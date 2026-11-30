@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="fi">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -14,31 +15,50 @@
         <div class="container">
             <nav>
                 <div class="logo">
-                    <span>Aloita lintuharrastus</span>
+                    <a href="etusivu.html">Aloita lintuharrastus</a>
                 </div>
 
                 <ul>
-                    <li><a href="etusivu.html" class="active">Etusivu</a></li>
+                    <li><a href="etusivu.html">Etusivu</a></li>
                     <li><a href="lintulajit.html">Lintulajit</a></li>
-                    <li><a href="contact.html">Ota yhteyttä</a></li>
+                    <li><a href="contact.html" class="active">Ota yhteyttä</a></li>
                 </ul>
             </nav>
         </div>
     </header>
 
-    <main>
-        <section class="hero">
-            <div class="container">
-                <div class="hero-content">
+    <main class="container">
 
-                    <h1></h1>
+        <section class="contact-section">
 
-                    <p>.</p>
+            <h1>Ota yhteyttä</h1>
 
-                    <img src="images/rentoa.png" alt="Pääroolissa: ">
+            <p>
+                Lähetä meille viesti, mikäli kiinnostuit lintuharrastuksen aloittamisesta. Opastamme sinut mielellämme
+                alkuun ja vastaamme kysymyksiisi!
+            </p>
 
-                </div>
-            </div>
+            <form class="card" action="https://httpbin.org/post" method="post">
+
+                <p>*Pakolliset kohdat on merkitty tähdellä.</p>
+
+                <label for="name">Nimi*</label>
+                <input type="text" id="name" name="name" placeholder="Kirjoita nimesi" required minlength="2">
+
+                <label for="email">Sähköpostiosoite*</label>
+                <input type="email" id="email" name="email" placeholder="esimerkki@gmail.com" required>
+
+                <label for="phone">Puhelinnumero</label>
+                <input type="tel" id="phone" name="phone" placeholder="040 123 4567">
+
+                <label for="message">Viesti*</label>
+                <textarea id="message" name="message" rows="5" placeholder="Kirjoita viestisi tähän..." required
+                    minlength="10"></textarea>
+
+                <button type="submit">Lähetä</button>
+
+            </form>
+
         </section>
 
     </main>
@@ -46,11 +66,10 @@
     <footer>
         <h2>Yhteystiedot</h2>
         <p>Lintubongarit</p>
-        <p>Sähköposti: 
-            <a href="mailto:info@lintubongarit.fi">info@lintubongarit.fi</a>
-        </p>
+        <p>Sähköposti: <a href="mailto:info@lintubongarit.fi">info@lintubongarit.fi</a></p>
         <p>Puhelin: <a href="tel:0401234567">040 123 4567</a></p>
         <p>&copy; 2026 Lintubongarit. Kaikki oikeudet pidätetään.</p>
     </footer>
 </body>
-</html> 
+
+</html>
