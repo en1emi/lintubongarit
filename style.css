@@ -246,7 +246,7 @@ cursor: pointer;
 }
 
 /* Mobiilinäkymä */
-@media (max-width: 899px) {
+@media (max-width: 600px) {
     .hero-row {
         grid-template-columns: 1fr;
         text-align: center;
