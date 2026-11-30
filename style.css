@@ -1,0 +1,271 @@
+/* Perustyyli */
+* { 
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Georgia, serif;
+    color: white;
+    background-color: rgb(199, 120, 41);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+a {
+    color: white;
+}
+
+/* header */
+header {
+    padding: 16px 0;
+    background-color: rgb(10, 71, 10);
+}   
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 15px;
+}
+
+/* Navigointipalkki */
+nav {
+    min-height: 72px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Navigointilista */
+nav ul {
+    display: flex;
+    gap: 2rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+/* Navigointilinkit */
+nav ul a {
+    font-family: Georgia, cursive;
+    font-size: 20px;
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+/* Hiiren vieminen linkin päälle */
+nav ul a:hover {
+    color: white;
+}
+
+/* Aktiivinen sivu */
+nav ul a.active {
+    font-weight: bold;
+}
+
+.logo {
+    font-family: Georgia, cursive;
+    font-size: 38px;
+    font-weight: 400;
+    color: white;
+    text-decoration: none;
+}
+
+.logo a {                                                                        
+    text-decoration: none;
+}
+
+/* Päävalikko */
+.main-nav {
+    display: flex;
+    gap: 20px;
+}
+
+.main-nav a {
+    padding: 8px 0;
+    text-decoration: none;
+}
+
+/* hero osuus*/
+
+.section-title {
+    color: black;
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+}
+
+.hero {
+    padding: 60px 20px;
+    color: black;
+    background-color: #DCEBF0;
+}
+
+.hero-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    align-items: center;
+}
+
+.hero-sisalto p {
+    max-width: 500px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.card {
+    color: black;
+    background-color: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(43, 53, 188, 0.1);
+}
+
+.card img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    display: block;
+}
+
+.korttilinkit {
+    display: flex;
+    gap: 12px;
+    margin: 15px 0;
+    flex-wrap: wrap;
+}
+
+.korttilinkki {
+    display: inline-block;
+    padding: 10px 18px;
+    background-color: #263f6a;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+
+.korttilinkki:hover {
+    background-color: #1a2c4b;
+}
+
+footer {
+    background-color: rgb(10, 71, 10);
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+}
+
+footer h2 {
+    margin-bottom: 15px;
+}
+
+footer p {
+    margin: 8px 0;
+}
+
+/* Veneen tiedot sivu*/
+
+.boat-details img {
+    width: 200px;
+    height: 140px;
+    object-fit: cover;
+    margin: 10px;
+    border-radius: 8px;
+}
+
+.boat-gallery {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+/* Yhteydenottosivu */
+.contact-section {
+width: 80%;
+max-width: 600px;
+margin: 30px auto;
+}
+.contact-section h1 {
+color: #12344d;
+text-align: center;
+}
+.contact-section>p {
+text-align: center;
+margin-bottom: 20px;
+}
+.contact-section .card {
+background-color: white;
+padding: 20px;
+}
+/* Pakolliset kentät */
+.contact-section .card p {
+color: #12344d;
+margin-bottom: 10px;
+}
+.contact-section label {
+display: block;
+margin-top: 10px;
+color: #12344d;
+}
+.contact-section input,
+.contact-section select,
+.contact-section textarea {
+width: 100%;
+padding: 8px;
+margin-top: 5px;
+box-sizing: border-box;
+}
+.contact-section button {
+background-color: #12344d;
+color: white;
+padding: 10px 20px;
+margin-top: 15px;
+border: none;
+cursor: pointer;
+}
+
+/* Mobiilinäkymä */
+@media (max-width: 899px) {
+    .hero-row {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-section {
+        width: 95%;
+    }
+
+    .boat-gallery {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .boat-gallery img {
+        max-width: 100%;
+    }
+}
