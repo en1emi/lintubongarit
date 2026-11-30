@@ -140,21 +140,21 @@ nav ul a.active {
     margin-bottom: 10px;
 }
 
-.faq summary {
+.ukk summary {
     font-weight: bold;
     cursor: pointer; /* hiiren osoitin näyttää klikattavalta */
 }
 
-.faq summary:focus-visible {
+.ukk summary:focus-visible {
     outline: 3px solid white; /* näppäimistökohdistus näkyy */
     outline-offset: 4px;
 }
 
-.faq details[open] summary {
+.ukk details[open] summary {
     margin-bottom: 10px; /* väli kysymyksen ja vastauksen välille, kun auki */
 }
 
-.faq details p {
+.ukk details p {
     margin: 0;
 }
 
@@ -230,7 +230,7 @@ max-width: 600px;
 margin: 30px auto;
 }
 .contact-section h1 {
-color: #12344d;
+color: white;
 text-align: center;
 }
 .contact-section>p {
