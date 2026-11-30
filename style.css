@@ -158,7 +158,7 @@ nav ul a.active {
     margin: 0;
 }
 
-.cards {
+.lintu-gallery {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 25px;
