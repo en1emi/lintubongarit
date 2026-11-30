@@ -62,7 +62,6 @@ nav ul {
 nav ul a {
     font-family: Georgia, cursive;
     font-size: 20px;
-    color: white;
     text-decoration: none;
     transition: color 0.3s ease;
 }
@@ -70,6 +69,7 @@ nav ul a {
 /* Hiiren vieminen linkin päälle */
 nav ul a:hover {
     color: white;
+    text-decoration: underline;
 }
 
 /* Aktiivinen sivu */
@@ -81,7 +81,6 @@ nav ul a.active {
     font-family: Georgia, cursive;
     font-size: 38px;
     font-weight: 400;
-    color: white;
     text-decoration: none;
 }
 
@@ -90,10 +89,6 @@ nav ul a.active {
 }
 
 /* Päävalikko */
-.main-nav {
-    display: flex;
-    gap: 20px;
-}
 
 .main-nav a {
     padding: 8px 0;
@@ -103,7 +98,6 @@ nav ul a.active {
 /* hero osuus*/
 
 .section-title {
-    color: white;
     text-align: center;
     font-size: 2rem;
     margin-bottom: 1.5rem;
@@ -111,11 +105,16 @@ nav ul a.active {
 
 .hero {
     padding: 60px 20px;
-    color: white;
     background-color: #DCEBF0;
     background-image: url('images/varpunen.webp');
+    text-shadow: 0 1px 3px rgba(0,0,0,0.7); 
     background-size: cover;
-    background-position: center 60%;
+    background-position: center 55%;
+
+    min-height: clamp(250px, 35vw, 600px);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
 }
 
 .hero-row {
@@ -133,16 +132,16 @@ nav ul a.active {
 
 .ukk details {
     background-color: #8Da98A;
-    color: white;
-    border: 1px solid black;
+    color: #14281C;
+    border: 1px solid #234A33;
     border-radius: 6px;
-    padding: 15px;
     margin-bottom: 10px;
 }
 
 .ukk summary {
     font-weight: bold;
     cursor: pointer; /* hiiren osoitin näyttää klikattavalta */
+    padding: 15px;
 }
 
 .ukk summary:focus-visible {
@@ -150,13 +149,30 @@ nav ul a.active {
     outline-offset: 4px;
 }
 
+.ukk .vastaus {
+    padding: 0 20px 18px 38px;
+    line-height: 1.6;
+    max-width: 70ch;
+}
+
+.ukk .vastaus p {
+    margin: 0 0 8px;
+}
+
+.ukk .vastaus p:last-child {
+    margin-bottom: 0;
+}
+
 .ukk details[open] summary {
-    margin-bottom: 10px; /* väli kysymyksen ja vastauksen välille, kun auki */
+    border-bottom: 1px solid rgba(0,0,0,0.15);
+    margin-bottom: 12px; /* väli kysymyksen ja vastauksen välille, kun auki */
 }
 
 .ukk details p {
     margin: 0;
 }
+
+/* lintulajit */
 
 .lintu-gallery {
     display: grid;
@@ -204,6 +220,50 @@ nav ul a.active {
     background-color: #1a2c4b;
 }
 
+/* Yhteydenottosivu */
+.contact-section {
+    width: 80%;
+    max-width: 600px;
+    margin: 30px auto;
+}
+.contact-section h1 {
+    color: white;
+    text-align: center;
+}
+.contact-section>p {
+    text-align: center;
+    margin-bottom: 20px;
+}
+.contact-section .card {
+    background-color: white;
+    padding: 20px;
+}
+/* Pakolliset kentät */
+.contact-section .card p {
+    color: #12344d;
+    margin-bottom: 10px;
+}
+.contact-section label {
+    display: block;
+    margin-top: 10px;
+    color: #12344d;
+}
+.contact-section input,
+.contact-section select,
+.contact-section textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+}
+.contact-section button {
+    background-color: #12344d;
+    color: white;
+    padding: 10px 20px;
+    margin-top: 15px;
+    border: none;
+    cursor: pointer;
+}
+
 /* footer */
 footer {
     background-color: #244A35;
@@ -214,65 +274,49 @@ footer {
 }
 
 footer h2 {
-    margin-bottom: 15px;
+    margin: 0 0 15px;
 }
 
 footer p {
     margin: 8px 0;
 }
 
-
-
-/* Yhteydenottosivu */
-.contact-section {
-width: 80%;
-max-width: 600px;
-margin: 30px auto;
-}
-.contact-section h1 {
-color: white;
-text-align: center;
-}
-.contact-section>p {
-text-align: center;
-margin-bottom: 20px;
-}
-.contact-section .card {
-background-color: white;
-padding: 20px;
-}
-/* Pakolliset kentät */
-.contact-section .card p {
-color: #12344d;
-margin-bottom: 10px;
-}
-.contact-section label {
-display: block;
-margin-top: 10px;
-color: #12344d;
-}
-.contact-section input,
-.contact-section select,
-.contact-section textarea {
-width: 100%;
-padding: 8px;
-margin-top: 5px;
-box-sizing: border-box;
-}
-.contact-section button {
-background-color: #12344d;
-color: white;
-padding: 10px 20px;
-margin-top: 15px;
-border: none;
-cursor: pointer;
-}
-
 /* Mobiilinäkymä */
 @media (max-width: 600px) {
+    ,header.content {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    nav ul {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+        padding: 0;
+        margin: 0;
+    }
+
     .hero-row {
         grid-template-columns: 1fr;
         text-align: center;
+    }
+
+    .hero {
+        background-image:
+            linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+            url('images/varpunen.webp');
+        padding: 40px 15px;
+    }
+
+    .hero-sisalto p {
+        margin-left: auto;   /* max-width: 500px -kappaleet pysyvät keskellä */
+        margin-right: auto;
+    }
+
+    .ukk .vastaus {
+        padding-left: 20px;
     }
 
     .lintu-gallery {
