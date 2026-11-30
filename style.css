@@ -188,20 +188,7 @@ footer p {
     margin: 8px 0;
 }
 
-/* Lintulajit tiedot sivu*/
 
-.boat-details img {
-    width: 200px;
-    height: 140px;
-    object-fit: cover;
-    margin: 10px;
-    border-radius: 8px;
-}
-
-.boat-gallery {
-    display: flex;
-    flex-wrap: wrap;
-}
 
 /* Yhteydenottosivu */
 .contact-section {
@@ -263,12 +250,4 @@ cursor: pointer;
         width: 95%;
     }
 
-    .lintu-gallery {
-        flex-direction: column;
-        align-items: center;
-    }
-
-    .lintu-gallery img {
-        max-width: 100%;
-    }
 }
