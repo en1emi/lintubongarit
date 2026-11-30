@@ -164,7 +164,7 @@ nav ul a.active {
     gap: 25px;
 }
 
-.card {
+.lintu-kortti {
     color: black;
     background-color: white;
     padding: 20px;
@@ -172,11 +172,14 @@ nav ul a.active {
     box-shadow: 0 4px 10px rgba(43, 53, 188, 0.1);
 }
 
-.card img {
+.lintu-kortti img {
     width: 100%;
     height: auto;
     border-radius: 10px;
     display: block;
+}
+.kortti-tiedot {
+    padding: 20px;
 }
 
 .korttilinkit {
@@ -218,20 +221,7 @@ footer p {
     margin: 8px 0;
 }
 
-/* Veneen tiedot sivu*/
 
-.boat-details img {
-    width: 200px;
-    height: 140px;
-    object-fit: cover;
-    margin: 10px;
-    border-radius: 8px;
-}
-
-.boat-gallery {
-    display: flex;
-    flex-wrap: wrap;
-}
 
 /* Yhteydenottosivu */
 .contact-section {
@@ -279,18 +269,18 @@ cursor: pointer;
 }
 
 /* Mobiilinäkymä */
-@media (max-width: 899px) {
+@media (max-width: 600px) {
+    .hero-row {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .lintu-gallery {
+        grid-template-columns: 1fr;
+    }
 
     .contact-section {
         width: 95%;
     }
 
-    .boat-gallery {
-        flex-direction: column;
-        align-items: center;
-    }
-
-    .boat-gallery img {
-        max-width: 100%;
-    }
 }
