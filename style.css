@@ -7,7 +7,7 @@ body {
     margin: 0;
     font-family: Georgia, serif;
     color: white;
-    background-color: rgb(199, 120, 41);
+    background-color: #3f704f;
     min-height: 100vh;
     display: flex;
     flex-direction: column;
@@ -30,7 +30,7 @@ a {
 /* header */
 header {
     padding: 16px 0;
-    background-color: rgb(10, 71, 10);
+    background-color: #244A35;
 }   
 
 .header-content {
@@ -103,7 +103,7 @@ nav ul a.active {
 /* hero osuus*/
 
 .section-title {
-    color: black;
+    color: white;
     text-align: center;
     font-size: 2rem;
     margin-bottom: 1.5rem;
@@ -111,8 +111,11 @@ nav ul a.active {
 
 .hero {
     padding: 60px 20px;
-    color: black;
+    color: white;
     background-color: #DCEBF0;
+    background-image: url('images/varpunen.webp');
+    background-size: cover;
+    background-position: center 60%;
 }
 
 .hero-row {
@@ -124,6 +127,35 @@ nav ul a.active {
 
 .hero-sisalto p {
     max-width: 500px;
+}
+
+/* UKK */
+
+.ukk details {
+    background-color: #8Da98A;
+    color: white;
+    border: 1px solid black;
+    border-radius: 6px;
+    padding: 15px;
+    margin-bottom: 10px;
+}
+
+.faq summary {
+    font-weight: bold;
+    cursor: pointer; /* hiiren osoitin näyttää klikattavalta */
+}
+
+.faq summary:focus-visible {
+    outline: 3px solid white; /* näppäimistökohdistus näkyy */
+    outline-offset: 4px;
+}
+
+.faq details[open] summary {
+    margin-bottom: 10px; /* väli kysymyksen ja vastauksen välille, kun auki */
+}
+
+.faq details p {
+    margin: 0;
 }
 
 .cards {
@@ -169,8 +201,9 @@ nav ul a.active {
     background-color: #1a2c4b;
 }
 
+/* footer */
 footer {
-    background-color: rgb(10, 71, 10);
+    background-color: #244A35;
     color: white;
     text-align: center;
     padding: 25px;
@@ -247,14 +280,6 @@ cursor: pointer;
 
 /* Mobiilinäkymä */
 @media (max-width: 899px) {
-    .hero-row {
-        grid-template-columns: 1fr;
-        text-align: center;
-    }
-
-    .cards {
-        grid-template-columns: 1fr;
-    }
 
     .contact-section {
         width: 95%;
