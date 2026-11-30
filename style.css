@@ -126,13 +126,13 @@ nav ul a.active {
     max-width: 500px;
 }
 
-.cards {
+.lintu-gallery {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 25px;
 }
 
-.card {
+.lintu-kortti {
     color: black;
     background-color: white;
     padding: 20px;
@@ -140,11 +140,14 @@ nav ul a.active {
     box-shadow: 0 4px 10px rgba(43, 53, 188, 0.1);
 }
 
-.card img {
+.lintu-kortti img {
     width: 100%;
     height: auto;
     border-radius: 10px;
     display: block;
+}
+.kortti-tiedot {
+    padding: 20px;
 }
 
 .korttilinkit {
@@ -185,7 +188,7 @@ footer p {
     margin: 8px 0;
 }
 
-/* Veneen tiedot sivu*/
+/* Lintulajit tiedot sivu*/
 
 .boat-details img {
     width: 200px;
@@ -252,7 +255,7 @@ cursor: pointer;
         text-align: center;
     }
 
-    .cards {
+    .lintu-gallery {
         grid-template-columns: 1fr;
     }
 
@@ -260,12 +263,12 @@ cursor: pointer;
         width: 95%;
     }
 
-    .boat-gallery {
+    .lintu-gallery {
         flex-direction: column;
         align-items: center;
     }
 
-    .boat-gallery img {
+    .lintu-gallery img {
         max-width: 100%;
     }
 }
