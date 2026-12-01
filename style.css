@@ -283,7 +283,7 @@ footer p {
 
 /* Mobiilinäkymä */
 @media (max-width: 600px) {
-    ,header.content {
+    .header.content {
         flex-direction: column;
         align-items: center;
         gap: 10px;
